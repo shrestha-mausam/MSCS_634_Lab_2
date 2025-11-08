@@ -1,0 +1,27 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+ENV/
+env/
+venv/
+
+# Jupyter artifacts
+.ipynb_checkpoints/
+.jupyter/
+
+# macOS metadata
+.DS_Store
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build / distribution
+dist/
+build/
+
+
